@@ -10,6 +10,11 @@ URL:		https://msmtp.sourceforge.net/
 Source0:	https://marlam.de/msmtp/releases/%{name}-%{version}.tar.xz
 #source mirror: https://github.com/marlam/msmtp-mirror
 Source1:	msmtprc
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gettext
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(libgcrypt)
