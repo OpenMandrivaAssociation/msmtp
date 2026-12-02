@@ -3,7 +3,7 @@
 Summary:	An SMTP client
 Name:		msmtp
 Version:	1.8.33
-Release:	1
+Release:	2
 License:	GPLv3
 Group:		System/Servers
 URL:		https://msmtp.sourceforge.net/
